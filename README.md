@@ -22,13 +22,9 @@ A modern Vue 3 + TypeScript web application featuring:
 - **ESLint + Prettier** for code quality
 - **Professional error handling** with centralized notifications
 
-### 🎨 Web Components Library
-**Location:** `web/`
 
 A reusable component library showcasing modern web development patterns and best practices.
 
-### 🔌 Mock API Server
-**Location:** `mock-api/`
 
 A JSON Server-based mock API providing realistic data for development and testing.
 
